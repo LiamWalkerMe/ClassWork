@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<VBox alignment="CENTER" prefHeight="251.0" prefWidth="231.0" spacing="20.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cs112.lab09.controllers.MainController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Interactive Revisionist History Map" textAlignment="CENTER">
+      <font>
+         <Font name="System Bold" size="13.0" />
+      </font>
+   </Text>
+   <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Red Summer Edition" />
+   <Text strokeType="OUTSIDE" strokeWidth="0.0" text="In 1919, Red Summer was a patter of white-on-black violence &#10;that occurred in more than three dozen cities across the United &#10;States and in one rural county in Arkansas. The term &quot;Red &#10;Summer* was coined by civil rights activist and author James &#10;Weldon Johnson, who had been employed as a field secretary by &#10;the National Association for the Advancement of Colored People &#10;(NAACP) since 1916. It was branded &quot;Red Summer&quot; because of &#10;the bloodshed that occurred during the worst white-on-black &#10;violence in U.S. history." textAlignment="CENTER" />
+   <ImageView fitHeight="286.0" fitWidth="308.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../../images/Red-Summer.jpg" />
+      </image>
+   </ImageView>
+   <HBox alignment="TOP_CENTER" prefHeight="30.0" prefWidth="354.0">
+      <children>
+         <Button fx:id="StartButton" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#StartButtonAction" text="Start" textAlignment="CENTER" />
+         <Button fx:id="QuitButton" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#QuitButtonAction" text="Quit" textAlignment="CENTER" />
+      </children>
+   </HBox>
+</VBox>

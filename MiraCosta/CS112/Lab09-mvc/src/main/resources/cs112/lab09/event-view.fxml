@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cs112.lab09.controllers.EventController">
+   <children>
+      <BorderPane prefHeight="431.0" prefWidth="600.0">
+         <top>
+            <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0" BorderPane.alignment="CENTER">
+               <children>
+                  <Label fx:id="locationLabel" contentDisplay="CENTER" text="Location" wrapText="true">
+                     <font>
+                        <Font name="System Bold" size="20.0" />
+                     </font></Label>
+                  <Label fx:id="dateLabel" contentDisplay="CENTER" text="Date" wrapText="true" />
+               </children>
+            </VBox>
+         </top>
+         <center>
+            <VBox alignment="CENTER" prefHeight="132.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+               <children>
+                  <Label fx:id="revisedDescriptionLabel" alignment="CENTER" contentDisplay="CENTER" text="RevisedDescription" textAlignment="CENTER" wrapText="true" />
+               </children>
+            </VBox>
+         </center>
+         <bottom>
+            <Button fx:id="CloseButton" contentDisplay="CENTER" mnemonicParsing="false" onAction="#CloseButton" text="Close" BorderPane.alignment="CENTER" />
+         </bottom>
+      </BorderPane>
+   </children>
+</AnchorPane>

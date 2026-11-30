@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="1200.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cs112.ud3.controllers.FinalController">
+   <children>
+      <ImageView fitHeight="800.0" fitWidth="1200.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../images/background.png" />
+         </image></ImageView>
+      <AnchorPane fx:id="CharacterImageCollection" layoutX="517.0" layoutY="272.0" prefHeight="485.0" prefWidth="211.0">
+         <children>
+            <ImageView fx:id="PetStyleImage" fitHeight="78.0" fitWidth="83.0" layoutX="125.0" layoutY="280.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="SkinToneImage" fitHeight="256.0" fitWidth="96.0" layoutX="38.0" layoutY="93.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../images/skintones/SkinTone2.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="PantStyleImage" fitHeight="280.0" fitWidth="105.0" layoutX="34.0" layoutY="73.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="ShirtStyleImage" fitHeight="262.0" fitWidth="132.0" layoutX="21.0" layoutY="91.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="HairStyleImage" fitHeight="95.0" fitWidth="94.0" layoutX="38.0" layoutY="42.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fx:id="WeaponStyleImage" fitHeight="262.0" fitWidth="262.0" layoutX="-45.0" layoutY="90.0" pickOnBounds="true" preserveRatio="true" />
+         </children>
+      </AnchorPane>
+      <Button fx:id="quitButton" layoutX="595.0" layoutY="727.0" mnemonicParsing="false" onAction="#quitButtonAction" prefHeight="30.0" prefWidth="60.0" text="Quit" />
+   </children>
+</AnchorPane>
