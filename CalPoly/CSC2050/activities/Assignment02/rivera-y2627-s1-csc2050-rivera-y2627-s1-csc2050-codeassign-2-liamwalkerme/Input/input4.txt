@@ -1,0 +1,5 @@
+Write a program that reads "lines" from standard input until EOF.
+
+After reading each line, the program must print (on a separate line in the output) each "word" found on the line (words are delimited by white space characters).
+
+Your program is required to tokenize/separate the string into words using either the strtok function or the more modern strsep function.

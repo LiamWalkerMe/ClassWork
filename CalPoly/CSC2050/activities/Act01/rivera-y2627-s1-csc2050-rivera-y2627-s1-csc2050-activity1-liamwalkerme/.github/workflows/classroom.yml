@@ -1,0 +1,35 @@
+name: Autograding Tests
+'on':
+- push
+- repository_dispatch
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    - name: Set up Python
+      uses: actions/setup-python@v6
+      with:
+        python-version: '3.x'
+    - name: Make Script Executable
+      run: chmod +x tests.sh
+    - name: Double Tests
+      id: double-tests
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Double Tests
+        setup-command: ''
+        command: "./tests.sh"
+        timeout: 5
+    - name: Autograding Reporter
+      uses: classroom-resources/autograding-grading-reporter@v1
+      env:
+        DOUBLE-TESTS_RESULTS: "${{steps.double-tests.outputs.result}}"
+      with:
+        runners: double-tests

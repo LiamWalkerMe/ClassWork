@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "rivera-y2627-s1-csc2050"
+assignment: "rivera-y2627-s1-csc2050-codeassignme"
+secret: "qmijekcf"
+owner:
+  username: "LiamWalkerMe"
+  id: 114635256
+  accepted_at: "2026-10-02T19:20:22Z"
+source:
+  owner: "vrivera-cp"
+  owner_id: 113625064
+  repo: "Y2627-S1-CSC2050-CodeAssignment1"
+  branch: "main"

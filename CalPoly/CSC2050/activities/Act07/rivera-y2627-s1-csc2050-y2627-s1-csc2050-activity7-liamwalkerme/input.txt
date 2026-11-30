@@ -1,0 +1,4 @@
+hello
+mochi
+goodbye
+mochi

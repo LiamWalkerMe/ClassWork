@@ -1,0 +1,3 @@
+Hello this is a test for the word count program!
+This is another line
+I love CSC 2050!
